@@ -23,6 +23,18 @@ I'm currently seeking my **first professional opportunity in the technology indu
 - Cybersecurity
 - Software Development
 - Technology and Innovation
+---
 
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight)
+
+### 🛠️ Technologies
+
+[![My Skills](https://skillicons.dev/icons?i=python,java,js,html,css,linux,git)](https://skillicons.dev)
 ### 🎯 Goals
 I'm focused on continuous learning, building projects, and developing the skills needed to start my professional journey in the tech industry.
