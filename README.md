@@ -1,6 +1,8 @@
 # 👋 Hello, World!
 
 ![Family Rain GIF by PAWORKS](https://github.com/user-attachments/assets/a93954e9-dad0-4372-81cb-2624fb986ae0)
+
+
 My name is **Eduardo Levi**, and I'm currently studying **Systems Analysis and Development**.
 
 I'm passionate about technology and software development, with a strong interest in **Machine Learning** and **Cybersecurity**. I'm always looking to expand my knowledge, improve my skills, and explore new technologies.
