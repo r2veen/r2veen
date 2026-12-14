@@ -1,16 +1,28 @@
-## Hi there 👋
+## 👋 Hello, World!
 
-<!--
-**r2veen/r2veen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is **Eduardo Levi**, and I'm currently studying **Systems Analysis and Development**.
 
-Here are some ideas to get you started:
+I'm passionate about technology and software development, with a strong interest in **Machine Learning** and **Cybersecurity**. I'm always looking to expand my knowledge, improve my skills, and explore new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently seeking my **first professional opportunity in the technology industry**, where I can apply my knowledge, gain practical experience, and grow as a developer.
+
+### 📚 Currently Studying
+- Systems Analysis and Development
+
+### 💻 Technologies & Skills
+- Python
+- Java
+- JavaScript
+- HTML5
+- CSS3
+- Linux
+- Git & GitHub
+
+### 🚀 Areas of Interest
+- Machine Learning
+- Cybersecurity
+- Software Development
+- Technology and Innovation
+
+### 🎯 Goals
+I'm focused on continuous learning, building projects, and developing the skills needed to start my professional journey in the tech industry.
